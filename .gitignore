@@ -1,0 +1,18 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets (do not upload)
+Aug_Dataset/
+Web_Images/
+
+# Model files (too large for GitHub)
+*.h5
+*.keras
+*.pt
+
+# Python
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
